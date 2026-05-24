@@ -1,0 +1,171 @@
+body {
+  background-color: rgb(212, 240, 166);
+  padding-inline: 20px;
+  padding-block: 20px;
+  font-family: Poppins, sans-serif;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+}
+
+.hero-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+img {
+  width: 300px;
+  border-radius: 70px;
+}
+
+.intro {
+  margin: 0;
+  font-size: 18px;
+}
+.name {
+  font-size: 3rem;
+  margin: 0;
+}
+
+.title {
+  margin: 0;
+  font-size: 18px;
+}
+
+.title span {
+  color: rgb(84, 139, 1);
+}
+
+.matric-number {
+  margin: 0;
+}
+
+.about-header {
+  text-align: center;
+}
+
+.about-skill {
+  margin-inline: auto;
+}
+
+.about-and-skills {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.about,
+.skills {
+  width: 300px;
+  padding-inline: 15px;
+  padding-block: 20px;
+  border: 1px solid greenyellow;
+  border-radius: 20px;
+}
+.contact-header {
+  text-align: center;
+}
+.links {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+}
+.link1,
+.link2 {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+a {
+  text-decoration: none;
+}
+
+.view {
+  border: 1px solid greenyellow;
+  border-radius: 20px;
+  padding-inline: 5px;
+  padding-block: 10px;
+  width: 100px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.view:hover {
+  background-color: greenyellow;
+}
+
+.view a {
+  color: black;
+}
+/* Tablet */
+@media (min-width: 768px) {
+  body {
+    padding-inline: 40px;
+  }
+  .hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+  }
+  .hero-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .intro {
+    margin: 0;
+    font-size: 20px;
+  }
+  .name {
+    font-size: 6rem;
+    margin: 0;
+  }
+
+  img {
+    width: 300px;
+    border-radius: 20px;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+
+  .about-skill {
+    margin-inline: 10px;
+  }
+
+  .about-and-skills {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 10px;
+  }
+  .about,
+  .skills {
+    width: 400px;
+    padding-inline: 20px;
+    padding-block: 30px;
+    border: 1px solid greenyellow;
+  }
+  .links {
+    flex-direction: row;
+    gap: 4rem;
+  }
+  .link1,
+  .link2 {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+}

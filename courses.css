@@ -1,0 +1,46 @@
+body {
+  font-family: Poppins, sans-serif;
+}
+section {
+  margin-inline: auto;
+  padding-block: 30px;
+  width: 100%;
+}
+table,
+th,
+td {
+  border: 1px solid black;
+  border-collapse: collapse;
+}
+th,
+td {
+  padding: 5px;
+}
+td {
+  font-size: 14px;
+}
+a {
+  text-decoration: none;
+}
+button {
+  border: 1px solid greenyellow;
+  border-radius: 20px;
+  padding-inline: 5px;
+  padding-block: 10px;
+  width: 100px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+button:hover {
+  background-color: greenyellow;
+}
+button {
+  color: black;
+}
+
+@media (min-width: 768px) {
+  section {
+    max-width: 50%;
+    width: 100%;
+  }
+}
