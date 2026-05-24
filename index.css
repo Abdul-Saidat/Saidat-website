@@ -64,7 +64,7 @@ img {
   width: 300px;
   padding-inline: 15px;
   padding-block: 20px;
-  border: 1px solid greenyellow;
+  border: 2px solid greenyellow;
   border-radius: 20px;
 }
 .contact-header {
@@ -156,7 +156,7 @@ a {
     width: 400px;
     padding-inline: 20px;
     padding-block: 30px;
-    border: 1px solid greenyellow;
+    border: 2px solid greenyellow;
   }
   .links {
     flex-direction: row;
